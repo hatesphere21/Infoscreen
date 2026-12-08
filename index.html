@@ -12,7 +12,8 @@
       align-items: start;
     }
 
-    .embeds iframe {
+    .embeds iframe,
+    .embeds [data-hfs-widget] {
       box-sizing: border-box;
       width: 100%;
     }
@@ -23,11 +24,28 @@
       }
     }
   </style>
+  <script src="https://fahrplan.oebb.at/webapp/staticfiles/hafas-widget-core.1.0.0.js?language=de_DE" async></script>
 </head>
 <body>
   <main class="embeds">
-    <iframe src="https://wien.xn--ffi-rna.at/embed/abfahrten/60200927?height=auto&amp;rows=4" title="Abfahrten Neukagran – öffi" style="height:420px;border:0" data-oeffi-embed loading="lazy"></iframe>
-    <iframe src="https://calendar.google.com/calendar/embed?height=600&amp;wkst=1&amp;ctz=Europe%2FVienna&amp;showPrint=0&amp;src=ZHdvcmFrLmthbGVuZGVyQGdtYWlsLmNvbQ&amp;src=ZTRlZTQxODg5YzM1YWE3MWM1YmViOGRiYWRmMDBlYTQyYzg1ZTg2ZDE4MGRlMzVkYmM0NjY0MGY3MDI0NTVjY0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t&amp;src=MTEyM2RiMWRhMGUxNWJiYTZjMTMxNDFiYjJiNjAzYmJmNjI1ZDg3OTAwYzBkOTYwODk5ZTcyNzkxOGE0YzE4YkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&amp;src=YWszYm5jMWdqb2djOGszMm9rM240bWVxb2VodjZoazBAaW1wb3J0LmNhbGVuZGFyLmdvb2dsZS5jb20&amp;color=%23039be5&amp;color=%237cb342&amp;color=%23e4c441&amp;color=%23ff00bb" title="Google Calendar" style="border:solid 1px #777" width="800" height="600" frameborder="0" scrolling="no"></iframe>
+    <section>
+      <iframe src="https://wien.xn--ffi-rna.at/embed/abfahrten/60200927?height=auto&amp;rows=4" title="Abfahrten Neukagran – öffi" style="height:420px;border:0" data-oeffi-embed loading="lazy"></iframe>
+
+      <div
+        data-hfs-widget="true"
+        data-hfs-widget-cfg-colorscheme="light"
+        data-hfs-widget-sq="true"
+        data-hfs-widget-sq-displaymode="results"
+        data-hfs-widget-sq-pcls="7167"
+        data-hfs-widget-sq-maxjny="40"
+        data-hfs-widget-sq-location="A=1@O=Wien Erzherzog-Karl-Straße Bahnhst@X=16453235@Y=48229842@U=81@L=1292206@p=1796294320@"
+        data-hfs-widget-sq-locationname="Wien Erzherzog-Karl-Straße Bahnhst"
+        data-hfs-widget-sq-direction="A=1@O=WIEN@X=16341553@Y=48207036@U=80@L=001190100@B=1@p=1248698221@"
+        data-hfs-widget-sq-directionname="WIEN"
+      ></div>
+    </section>
+
+    <iframe src="https://calendar.google.com/calendar/embed?height=600&amp;wkst=1&amp;ctz=Europe%2FVienna&amp;showPrint=0&amp;src=ZHdvcmFrLmthbGVuZGVyQGdtYWlsLmNvbQ&amp;src=ZTRlZTQxODg5YzM1YWE3MWM1YmU1YjEzYzM1YTFkNDRlMmViNWUzYTAyNjNmOWRlZDQ5NzdlZWY5YjRiNzlkYTA&amp;src=MTEyM2RiMWRhMGUxNWJiYTZjMTMxNDFiYjJiNjA2YmJmNjI1ZDg3OTAwYzBkOTYwODk5ZTcyNzkxOGE0YzE4YkBjb250ZW50cy5nb29nbGUuY29t&amp;src=YWsyYm5jMWdqbjZkOWM4LTIyb3Zzb3Y5ZTFibWJiNGo0ZDhjazZBcTEwZ2RuOm9wdW5oMWxvb2Rvb3ZjLmNkfV2g&amp;src=YWsyYm5jMWdqbjZkOWM4LTIyb3Zzb3Y5ZTFibWJiNGo0ZDhjazZBcTEwZ2RuOm9wdW5oMWxvb2Rvb3ZjLmNkfV2g&amp;color=%23039be5&amp;color=%237cb342&amp;color=%23e4c441&amp;color=%23ff00bb" title="Google Calendar" style="border:solid 1px #777" width="800" height="600" frameborder="0" scrolling="no"></iframe>
   </main>
   <script src="https://wien.xn--ffi-rna.at/embed.js" async></script>
 </body>
